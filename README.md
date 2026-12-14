@@ -2,6 +2,10 @@
 
 <img width="75%" alt="banner" src="https://github.com/user-attachments/assets/efe0ec87-cb8b-434d-ad78-db74df91bc74" />
 
+<br/>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="10%" alt="coding gif" />
+
 <img width="100%" alt="gemini-svg" src="https://github.com/user-attachments/assets/eefde198-1a47-4e3c-896a-ff89ed6769bb" />
 
 <br/>
@@ -12,8 +16,6 @@
 [![Made in India](https://img.shields.io/badge/%F0%9F%87%AE%F0%9F%87%B3-Made%20in%20India-d29922?style=for-the-badge)](https://github.com/ErrorxCode)
 
 <br/>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="250" alt="coding gif" />
 
 </div>
 
