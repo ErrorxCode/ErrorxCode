@@ -1,132 +1,99 @@
 <div align="center">
 
-<!-- <img src="https://user-images.githubusercontent.com/74038190/226190894-18e959ba-d458-4a94-ac44-790190f2a947.gif" align="center" height="500" style="width: 100%" /> -->
-![banner](https://github.com/user-attachments/assets/ce7e1630-ebea-4b1a-9b34-d60a64bda174)
-
-  
-</div>  
-
-### <div align="center">I'm Rahil, a self-tout software developer, cracker and cyber enthusiast, Working for open-source community since started 🚀</div> 
-
-<img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" align="right" style="width: 50%" />
-
-<br/> 
-  
-
-- 🔭 I'm mostly interested in making developer life easier  
-  
-
-- 🌱 I create android apps, bots, chrome extentions, databases, and libraries 
-  
-
-- ❓ Ask me about anything related to Android, cybersecurity and related technologies  
-  
-
-- ⚡ Fun fact: I use tabs over spaces  
-
-
-<br/>  
-
-
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
-
-
-
-### Extras  
-<div align="center">  
-<a href="https://www.figma.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/figma-icon.svg" alt="Figma" height="50" /></a>  
-<a href="https://www.adobe.com/in/products/xd.html" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/adobexd.png" alt="Adobe XD" height="50" /></a>  
-<a href="https://mui.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mui.png" alt="Material UI" height="50" /></a>  
-</div>
-
-</td><td valign="top" width="33%">
-
-
-
-### Main  
-<div align="center">  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://www.android.com/intl/en_in/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/android-original-wordmark.svg" alt="Android" height="50" /></a>  
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" /></a>  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
-<a href="https://kotlinlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/kotlinlang-icon.svg" alt="Kotlin" height="50" /></a>  
-<a href="https://developer.apple.com/swift/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/swift-original-wordmark.svg" alt="Swift" height="50" /></a>  
-</div>
-
-</td><td valign="top" width="33%">
-
-
-
-### DevOps  
-<div align="center">  
-<a href="https://cloud.google.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/google_cloud-icon.svg" alt="GCP" height="50" /></a>  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" /></a>  
-</div>
-
-</td></tr></table>  
-
-<br/>  
-
-
-
-## Connect with me  
-<div align="center">
-<a href="https://twitter.com/x0_rahil" target="_blank">
-<img src=https://img.shields.io/badge/twitter-%2300acee.svg?&style=for-the-badge&logo=twitter&logoColor=white alt=twitter style="margin-bottom: 5px;" />
-</a>
-<a href="https://linkedin.com/in/devrahil" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>
-<a href="https://www.facebook.com/x0.rahil" target="_blank">
-<img src=https://img.shields.io/badge/facebook-%232E87FB.svg?&style=for-the-badge&logo=facebook&logoColor=white alt=facebook style="margin-bottom: 5px;" />
-</a>
-<a href="https://instagram.com/x0.rahil" target="_blank">
-<img src=https://img.shields.io/badge/instagram-%23000000.svg?&style=for-the-badge&logo=instagram&logoColor=white alt=instagram style="margin-bottom: 5px;" />
-</a>
-<a href="https://github.com/ErrorxCode" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://stackoverflow.com/users/errorxcode" target="_blank">
-<img src=https://img.shields.io/badge/stackoverflow-%23F28032.svg?&style=for-the-badge&logo=stackoverflow&logoColor=white alt=stackoverflow style="margin-bottom: 5px;" />
-</a>
-<a href="https://www.youtube.com/user/androdeveloper7261" target="_blank">
-<img src=https://img.shields.io/badge/youtube-%23EE4831.svg?&style=for-the-badge&logo=youtube&logoColor=white alt=youtube style="margin-bottom: 5px;" />
-</a>  
-</div>  
-  
-
-<br/>  
-
-
-## Github Stats  
-<div align="left"><img src="https://github-readme-stats.vercel.app/api?username=ErrorxCode&show_icons=true&count_private=true&hide_border=true" align="center" /></div>  
-
-<br/>  
-
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=ErrorxCode&&style=flat-square" align="center" />
-</div>  
-  
+<img src="https://github.com/user-attachments/assets/ce7e1630-ebea-4b1a-9b34-d60a64bda174" alt="banner" width="100%" />
 
 <br/>
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=F7B32B&center=true&vCenter=true&width=600&lines=Hey,+I'm+Rahil+%F0%9F%91%8B;Android+Developer+%C2%B7+Reverse+Engineer;Founder+of+Clorabase+%E2%9A%A1" alt="typing" />
 
+[![Open for freelancing](https://img.shields.io/badge/%F0%9F%91%8B-Open%20for%20freelancing-2ea44f?style=for-the-badge)](https://itsrahil.netlify.app/)
+[![Made in India](https://img.shields.io/badge/%F0%9F%87%AE%F0%9F%87%B3-Made%20in%20India-orange?style=for-the-badge)](https://github.com/ErrorxCode)
+[![Clorabase](https://img.shields.io/badge/Clorabase-Founder-8A2BE2?style=for-the-badge&logo=cloudflare&logoColor=white)](https://github.com/clorabase)
 
-<h2 align="left">🤝 Support</h2>
+<img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="420" alt="coding gif" />
 
-<p align="left">🎀 Contributions (<a href="https://guides.github.com/introduction/flow" title="GitHub flow">GitHub Flow</a>), 🔥 issues, and 🥮 feature requests are most welcome!</p>
+</div>
 
-<p align="left">💙 If you like my projects, Give them ⭐ and Share it with friends!</p>
-</p>
-<p align="left">Made with ❤️ in India</p>
+---
 
-<h1 align='left'>⚡️<i>Stay awesome!</i>⚡️</h1>
+### 🛠️ Stack
 
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=kotlin,java,android,python,bash,linux,git,github" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=js,figma,firebase,gradle,docker,netlify,androidstudio,postman" />
+</div>
 
-[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light)](https://github.com/piyushsuthar/github-readme-quotes)
+---
 
+### 🚀 Featured Projects
 
-![water](https://raw.githubusercontent.com/mayhemantt/mayhemantt/Update/svg/Bottom.svg)
+<div align="center">
+  <a href="https://github.com/ErrorxCode/FkNeo">
+    <img src="https://img.shields.io/badge/FkNeo-%F0%9F%94%A5%20106%20%E2%AD%90-orange?style=for-the-badge" alt="FkNeo" />
+  </a>
+  <a href="https://github.com/ErrorxCode/EasyInsta">
+    <img src="https://img.shields.io/badge/EasyInsta-%F0%9F%93%9A%2058%20%E2%AD%90-blue?style=for-the-badge" alt="EasyInsta" />
+  </a>
+  <a href="https://github.com/ErrorxCode/Auto-coursera">
+    <img src="https://img.shields.io/badge/Auto--coursera-%F0%9F%8E%A4%2044%20%E2%AD%90-red?style=for-the-badge" alt="Auto-coursera" />
+  </a>
+  <a href="https://github.com/ErrorxCode/JxInsta">
+    <img src="https://img.shields.io/badge/JxInsta-%F0%9F%94%8E%2041%20%E2%AD%90-green?style=for-the-badge" alt="JxInsta" />
+  </a>
+  <br/><br/>
+  <a href="https://github.com/ErrorxCode/16P-L4D2">
+    <img src="https://img.shields.io/badge/16P--L4D2-16%20player%20mod-1a1a2e?style=for-the-badge" alt="16P-L4D2" />
+  </a>
+  <a href="https://github.com/ErrorxCode/EarAcuity">
+    <img src="https://img.shields.io/badge/EarAcuity-Audiometry%20app-00b4d8?style=for-the-badge" alt="EarAcuity" />
+  </a>
+  <a href="https://github.com/ErrorxCode/Animated-border-compose">
+    <img src="https://img.shields.io/badge/Animated--border--compose-Compose%20library-e91e63?style=for-the-badge" alt="Animated-border-compose" />
+  </a>
+  <a href="https://github.com/ErrorxCode/ModernOnboarding">
+    <img src="https://img.shields.io/badge/ModernOnboarding-Onboarding%20lib-9c27b0?style=for-the-badge" alt="ModernOnboarding" />
+  </a>
+</div>
+
+---
+
+### 📊 Stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ErrorxCode&show_icons=true&count_private=true&hide_border=true&theme=radical" height="165" alt="stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ErrorxCode&layout=compact&hide_border=true&theme=radical" height="165" alt="langs" />
+  <br/><br/>
+  <img src="https://streak-stats.demolab.com/?user=ErrorxCode&hide_border=true&theme=radical" alt="streak" />
+  <br/><br/>
+  <img src="https://github-profile-trophy.vercel.app/?username=ErrorxCode&no-frame=true&no-bg=true&theme=onedark" width="100%" alt="trophies" />
+  <br/><br/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ErrorxCode&theme=radical&hide_border=true" width="100%" alt="activity" />
+</div>
+
+---
+
+### 🐍 Contribution Snake
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="snake" />
+
+---
+
+### 🤝 Connect
+
+<div align="center">
+  <a href="https://twitter.com/x0_rahil"><img src="https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://linkedin.com/in/devrahil"><img src="https://img.shields.io/badge/LinkedIn-%231E77B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://instagram.com/x1.rahil"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://stackoverflow.com/users/errorxcode"><img src="https://img.shields.io/badge/Stack%20Overflow-%23F28032.svg?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="StackOverflow" /></a>
+  <a href="https://www.youtube.com/user/androdeveloper7261"><img src="https://img.shields.io/badge/YouTube-%23EE4831.svg?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://itsrahil.netlify.app"><img src="https://img.shields.io/badge/Website-%234285F4.svg?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" /></a>
+</div>
+
+<br/>
+
+[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)](https://github.com/piyushsuthar/github-readme-quotes)
+
+<img src="https://komarev.com/ghpvc/?username=ErrorxCode&color=brightgreen&style=flat-square" alt="views" />
+
+<p align="center">⚡ <b>Stay awesome!</b> ⚡</p>
