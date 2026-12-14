@@ -2,11 +2,9 @@
 
 <img width="75%" alt="banner" src="https://github.com/user-attachments/assets/efe0ec87-cb8b-434d-ad78-db74df91bc74" />
 
-<br/>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="10%" alt="coding gif" />
-
 <img width="100%" alt="gemini-svg" src="https://github.com/user-attachments/assets/eefde198-1a47-4e3c-896a-ff89ed6769bb" />
+
+<img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="50%" alt="coding gif" />
 
 <br/>
 
