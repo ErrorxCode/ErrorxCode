@@ -1,132 +1,91 @@
 <div align="center">
 
-<!-- <img src="https://user-images.githubusercontent.com/74038190/226190894-18e959ba-d458-4a94-ac44-790190f2a947.gif" align="center" height="500" style="width: 100%" /> -->
-![banner](https://github.com/user-attachments/assets/ce7e1630-ebea-4b1a-9b34-d60a64bda174)
+# Rahil — ErrorxCode
 
-  
-</div>  
+**Android Developer · Open-source Builder · Reverse Engineering Enthusiast**
 
-### <div align="center">I'm Rahil, a self-tout software developer, cracker and cyber enthusiast, Working for open-source community since started 🚀</div> 
+I build Android applications, developer tools, libraries, and browser extensions. I enjoy digging into how software works, improving existing projects, and turning useful ideas into practical tools.
 
-<img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" align="right" style="width: 50%" />
+[![GitHub](https://img.shields.io/badge/GitHub-ErrorxCode-181717?style=for-the-badge&logo=github)](https://github.com/ErrorxCode)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-devrahil-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/devrahil)
+[![X](https://img.shields.io/badge/X-x0__rahil-000000?style=for-the-badge&logo=x)](https://twitter.com/x0_rahil)
 
-<br/> 
-  
-
-- 🔭 I'm mostly interested in making developer life easier  
-  
-
-- 🌱 I create android apps, bots, chrome extentions, databases, and libraries 
-  
-
-- ❓ Ask me about anything related to Android, cybersecurity and related technologies  
-  
-
-- ⚡ Fun fact: I use tabs over spaces  
-
-
-<br/>  
-
-
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
-
-
-
-### Extras  
-<div align="center">  
-<a href="https://www.figma.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/figma-icon.svg" alt="Figma" height="50" /></a>  
-<a href="https://www.adobe.com/in/products/xd.html" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/adobexd.png" alt="Adobe XD" height="50" /></a>  
-<a href="https://mui.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mui.png" alt="Material UI" height="50" /></a>  
 </div>
 
-</td><td valign="top" width="33%">
+---
 
+## About
 
+- Focused on **Android development**, **Kotlin**, **Java**, and **Jetpack Compose**.
+- Interested in **reverse engineering**, app internals, and Android tooling.
+- Build reusable libraries, automation tools, browser extensions, and media-related apps.
+- Enjoy exploring APIs, improving developer workflows, and contributing to open source.
 
-### Main  
-<div align="center">  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://www.android.com/intl/en_in/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/android-original-wordmark.svg" alt="Android" height="50" /></a>  
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" /></a>  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
-<a href="https://kotlinlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/kotlinlang-icon.svg" alt="Kotlin" height="50" /></a>  
-<a href="https://developer.apple.com/swift/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/swift-original-wordmark.svg" alt="Swift" height="50" /></a>  
-</div>
+## Selected projects
 
-</td><td valign="top" width="33%">
+A mix of original projects and upstream projects I follow or contribute to:
 
+| Project | What it does |
+| --- | --- |
+| [Auto-coursera](https://github.com/ErrorxCode/Auto-coursera) | Chrome extension focused on automating repetitive Coursera workflows. |
+| [Animated-border-compose](https://github.com/ErrorxCode/Animated-border-compose) | Jetpack Compose library for animated gradient borders. |
+| [ExpandableCard](https://github.com/ErrorxCode/ExpandableCard) | Customizable expandable and collapsible Compose card component. |
+| [EarAcuity](https://github.com/ErrorxCode/EarAcuity) | Android audiometry and hearing-test application. |
+| [ModernOnboarding](https://github.com/ErrorxCode/ModernOnboarding) | Android onboarding and walkthrough UI library. |
+| [AsyncTask](https://github.com/ErrorxCode/AsyncTask) | Java library for running asynchronous tasks across Android and JVM projects. |
 
+### Recent open-source activity
 
-### DevOps  
-<div align="center">  
-<a href="https://cloud.google.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/google_cloud-icon.svg" alt="GCP" height="50" /></a>  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" /></a>  
-</div>
+I've also been working around and exploring projects in the Android and media-client ecosystem:
 
-</td></tr></table>  
+- [Morphe Manager](https://github.com/MorpheApp/morphe-manager) — Android app patching ecosystem.
+- [MeeTube](https://github.com/yashoncode/meetube) — YouTube and YouTube Music client for Android.
+- [ArchiveTune](https://github.com/rukamori/ArchiveTune) — Android music player with local-file and YouTube Music support.
+- [Echo Music](https://github.com/EchoMusicApp/Echo-Music) — YouTube Music client.
+- [BitChord](https://github.com/kushagrasinghx/BitChord) — YouTube music client with an Apple Music-inspired interface.
 
-<br/>  
+*The projects above are upstream repositories; links point to their canonical sources.*
 
-
-
-## Connect with me  
-<div align="center">
-<a href="https://twitter.com/x0_rahil" target="_blank">
-<img src=https://img.shields.io/badge/twitter-%2300acee.svg?&style=for-the-badge&logo=twitter&logoColor=white alt=twitter style="margin-bottom: 5px;" />
-</a>
-<a href="https://linkedin.com/in/devrahil" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>
-<a href="https://www.facebook.com/x0.rahil" target="_blank">
-<img src=https://img.shields.io/badge/facebook-%232E87FB.svg?&style=for-the-badge&logo=facebook&logoColor=white alt=facebook style="margin-bottom: 5px;" />
-</a>
-<a href="https://instagram.com/x0.rahil" target="_blank">
-<img src=https://img.shields.io/badge/instagram-%23000000.svg?&style=for-the-badge&logo=instagram&logoColor=white alt=instagram style="margin-bottom: 5px;" />
-</a>
-<a href="https://github.com/ErrorxCode" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://stackoverflow.com/users/errorxcode" target="_blank">
-<img src=https://img.shields.io/badge/stackoverflow-%23F28032.svg?&style=for-the-badge&logo=stackoverflow&logoColor=white alt=stackoverflow style="margin-bottom: 5px;" />
-</a>
-<a href="https://www.youtube.com/user/androdeveloper7261" target="_blank">
-<img src=https://img.shields.io/badge/youtube-%23EE4831.svg?&style=for-the-badge&logo=youtube&logoColor=white alt=youtube style="margin-bottom: 5px;" />
-</a>  
-</div>  
-  
-
-<br/>  
-
-
-## Github Stats  
-<div align="left"><img src="https://github-readme-stats.vercel.app/api?username=ErrorxCode&show_icons=true&count_private=true&hide_border=true" align="center" /></div>  
-
-<br/>  
+## Tech stack
 
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=ErrorxCode&&style=flat-square" align="center" />
-</div>  
-  
 
-<br/>
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
+</div>
 
+## GitHub
 
-<h2 align="left">🤝 Support</h2>
+<div align="center">
 
-<p align="left">🎀 Contributions (<a href="https://guides.github.com/introduction/flow" title="GitHub flow">GitHub Flow</a>), 🔥 issues, and 🥮 feature requests are most welcome!</p>
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=ErrorxCode&show_icons=true&hide_border=true&theme=transparent)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ErrorxCode&layout=compact&hide_border=true&theme=transparent)
 
-<p align="left">💙 If you like my projects, Give them ⭐ and Share it with friends!</p>
-</p>
-<p align="left">Made with ❤️ in India</p>
+[![GitHub Streak](https://streak-stats.demolab.com?user=ErrorxCode&hide_border=true&theme=transparent)](https://git.io/streak-stats)
 
-<h1 align='left'>⚡️<i>Stay awesome!</i>⚡️</h1>
+</div>
 
+## Connect
 
-[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light)](https://github.com/piyushsuthar/github-readme-quotes)
+- **LinkedIn:** [devrahil](https://linkedin.com/in/devrahil)
+- **X:** [@x0_rahil](https://twitter.com/x0_rahil)
+- **Instagram:** [@x0.rahil](https://instagram.com/x0.rahil)
+- **YouTube:** [AndroDeveloper](https://www.youtube.com/user/androdeveloper7261)
+- **Stack Overflow:** [ErrorxCode](https://stackoverflow.com/users/errorxcode)
 
+---
 
-![water](https://raw.githubusercontent.com/mayhemantt/mayhemantt/Update/svg/Bottom.svg)
+<div align="center">
+
+*Open source is better when we build and learn together.*
+
+![Profile views](https://komarev.com/ghpvc/?username=ErrorxCode&style=flat-square&color=blue)
+
+</div>
