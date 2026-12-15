@@ -14,11 +14,11 @@
   <b>🇮🇳 Made in India</b>
 </p>
 
-<p align="center">
-  <sub>Android developer building apps, libraries and developer tools with Kotlin, Java and Jetpack Compose.<br/>
-  Exploring Android internals, reverse engineering and automation.<br/>
-  Interested in open source, clean engineering and practical AI experiments.</sub>
-</p>
+<h3 align="center">
+  📱 Android developer building apps, libraries and developer tools with Kotlin, Java and Jetpack Compose.<br/>
+  🔍 Exploring Android internals, reverse engineering and automation.<br/>
+  💡 Interested in open source, clean engineering and practical AI experiments.
+</h3>
 
 <br/>
 
@@ -36,7 +36,8 @@
 
 <h2 align="center">🚀 Featured Projects</h2>
 
-<table>
+<div align="center">
+<table align="center">
   <tr>
     <td align="center" width="33.33%">
       <a href="https://github.com/instagram4j/instagram4j"><b>Instagram4j</b></a><br/>
@@ -58,12 +59,12 @@
     <td align="center" width="33.33%">
       <a href="https://github.com/ErrorxCode/BitChord"><b>BitChord</b></a><br/>
       <sub>Aesthetic YouTube Music client</sub><br/><br/>
-      <img src="https://img.shields.io/github/stars/ErrorxCode/BitChord?style=flat&label=Stars&labelColor=21262d&color=f08c00" alt="BitChord stars" />
+      <a href="https://github.com/kushagrasinghx/BitChord/pulls?q=is%3Apr+author%3AErrorxCode"><img src="https://img.shields.io/badge/Contribution-Contributor-f08c00?style=flat&amp;labelColor=21262d" alt="Contribution badge — BitChord" /></a>
     </td>
     <td align="center" width="33.33%">
       <a href="https://github.com/ErrorxCode/ArchiveTune"><b>ArchiveTune</b></a><br/>
       <sub>Privacy-focused YouTube Music client for Android</sub><br/><br/>
-      <img src="https://img.shields.io/github/stars/ErrorxCode/ArchiveTune?style=flat&label=Stars&labelColor=21262d&color=7048e8" alt="ArchiveTune stars" />
+      <a href="https://github.com/rukamori/ArchiveTune/pulls?q=is%3Apr+author%3AErrorxCode"><img src="https://img.shields.io/badge/Contribution-Contributor-7048e8?style=flat&amp;labelColor=21262d" alt="Contribution badge — ArchiveTune" /></a>
     </td>
     <td align="center" width="33.33%">
       <a href="https://github.com/ErrorxCode/Hijack"><b>Hijack</b></a><br/>
@@ -72,6 +73,7 @@
     </td>
   </tr>
 </table>
+</div>
 
 
 <h2 align="center">📊 Stats</h2>
