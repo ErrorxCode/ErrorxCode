@@ -15,7 +15,9 @@
 </p>
 
 <p align="center">
-  <sub>Android apps &nbsp;·&nbsp; Bots &nbsp;·&nbsp; Chrome extensions &nbsp;·&nbsp; Open-source libraries</sub>
+  <sub>Android developer building apps, libraries and developer tools with Kotlin, Java and Jetpack Compose.<br/>
+  Exploring Android internals, reverse engineering and automation.<br/>
+  Interested in open source, clean engineering and practical AI experiments.</sub>
 </p>
 
 <br/>
@@ -36,47 +38,37 @@
 
 <table>
   <tr>
-    <td align="center" width="25%">
+    <td align="center" width="33.33%">
       <a href="https://github.com/instagram4j/instagram4j"><b>Instagram4j</b></a><br/>
       <sub>Reverse-engineered Instagram API for Java</sub><br/><br/>
       <img src="https://img.shields.io/github/stars/instagram4j/instagram4j?style=flat&label=Stars&labelColor=21262d&color=e8590c" alt="Instagram4j stars" />
     </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/ErrorxCode/EasyInsta"><b>EasyInsta</b></a><br/>
-      <sub>Simple wrapper around instagram4j</sub><br/><br/>
-      <img src="https://img.shields.io/github/stars/ErrorxCode/EasyInsta?style=flat&label=Stars&labelColor=21262d&color=c2255c" alt="EasyInsta stars" />
+    <td align="center" width="33.33%">
+      <a href="https://github.com/Clorabase/Clorine"><b>Clorine</b></a><br/>
+      <sub>LRU in-memory &amp; on-disk caching for Java</sub><br/><br/>
+      <img src="https://img.shields.io/github/stars/Clorabase/Clorine?style=flat&label=Stars&labelColor=21262d&color=1971c2" alt="Clorine stars" />
     </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/ErrorxCode/Auto-coursera"><b>Auto-coursera</b></a><br/>
-      <sub>One-click Coursera course completer</sub><br/><br/>
-      <img src="https://img.shields.io/github/stars/ErrorxCode/Auto-coursera?style=flat&label=Stars&labelColor=21262d&color=1971c2" alt="Auto-coursera stars" />
-    </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/ErrorxCode/JxInsta"><b>JxInsta</b></a><br/>
-      <sub>Modern OOP rewrite of the Instagram API</sub><br/><br/>
-      <img src="https://img.shields.io/github/stars/ErrorxCode/JxInsta?style=flat&label=Stars&labelColor=21262d&color=7048e8" alt="JxInsta stars" />
+    <td align="center" width="33.33%">
+      <a href="https://github.com/Clorabase/ClorastoreDB"><b>ClorastoreDB</b></a><br/>
+      <sub>Firestore-inspired document database for Android</sub><br/><br/>
+      <img src="https://img.shields.io/github/stars/Clorabase/ClorastoreDB?style=flat&label=Stars&labelColor=21262d&color=0b7285" alt="ClorastoreDB stars" />
     </td>
   </tr>
   <tr>
-    <td align="center" width="25%">
-      <a href="https://github.com/ErrorxCode/16P-L4D2"><b>16P-L4D2</b></a><br/>
-      <sub>Left 4 Dead 2 mod for 16 players</sub><br/><br/>
-      <img src="https://img.shields.io/github/stars/ErrorxCode/16P-L4D2?style=flat&label=Stars&labelColor=21262d&color=c92a2a" alt="16P-L4D2 stars" />
+    <td align="center" width="33.33%">
+      <a href="https://github.com/ErrorxCode/BitChord"><b>BitChord</b></a><br/>
+      <sub>Aesthetic YouTube Music client</sub><br/><br/>
+      <img src="https://img.shields.io/github/stars/ErrorxCode/BitChord?style=flat&label=Stars&labelColor=21262d&color=f08c00" alt="BitChord stars" />
     </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/ErrorxCode/EarAcuity"><b>EarAcuity</b></a><br/>
-      <sub>Hearing-test &amp; audiometry Android app</sub><br/><br/>
-      <img src="https://img.shields.io/github/stars/ErrorxCode/EarAcuity?style=flat&label=Stars&labelColor=21262d&color=0b7285" alt="EarAcuity stars" />
+    <td align="center" width="33.33%">
+      <a href="https://github.com/ErrorxCode/ArchiveTune"><b>ArchiveTune</b></a><br/>
+      <sub>Privacy-focused YouTube Music client for Android</sub><br/><br/>
+      <img src="https://img.shields.io/github/stars/ErrorxCode/ArchiveTune?style=flat&label=Stars&labelColor=21262d&color=7048e8" alt="ArchiveTune stars" />
     </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/ErrorxCode/Animated-border-compose"><b>Animated-border-compose</b></a><br/>
-      <sub>Gradient animated borders for Compose</sub><br/><br/>
-      <img src="https://img.shields.io/github/stars/ErrorxCode/Animated-border-compose?style=flat&label=Stars&labelColor=21262d&color=f08c00" alt="Animated-border-compose stars" />
-    </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/ErrorxCode/ModernOnboarding"><b>ModernOnboarding</b></a><br/>
-      <sub>Onboarding screens for Android apps</sub><br/><br/>
-      <img src="https://img.shields.io/github/stars/ErrorxCode/ModernOnboarding?style=flat&label=Stars&labelColor=21262d&color=2b8a3e" alt="ModernOnboarding stars" />
+    <td align="center" width="33.33%">
+      <a href="https://github.com/ErrorxCode/Hijack"><b>Hijack</b></a><br/>
+      <sub>Browser extension for website interaction controls</sub><br/><br/>
+      <img src="https://img.shields.io/github/stars/ErrorxCode/Hijack?style=flat&label=Stars&labelColor=21262d&color=c92a2a" alt="Hijack stars" />
     </td>
   </tr>
 </table>
@@ -112,12 +104,14 @@
   <a href="https://itsrahil.netlify.app"><img src="https://img.shields.io/badge/Website-%2358A6FF.svg?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" /></a>
 </div>
 
+<div align="center">
+
 <br/>
-
-
 
 <p align="center">
   ⚡ <b>Stay awesome!</b>
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=github_dark"/>
   <img src="https://komarev.com/ghpvc/?username=ErrorxCode&color=58a6ff&style=flat-square" alt="profile views" />
 </p>
+
+</div>
